@@ -56,4 +56,4 @@ Tianyu Zhang, Geyu Zhou, Lambertus Klei, Peng Liu, Alexandra Chouldechova, Hongy
 
 ## Life
 
-We have two [guinea pigs](/files/guinea_pigs.JPG)
+We live with two [guinea pigs](/files/guinea_pigs.JPG).
