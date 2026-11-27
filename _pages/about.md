@@ -18,25 +18,21 @@ Here is my [CV](/files/CV.pdf). Feel free to contact me if you find anything int
 
 ## Selected Publications (and why we studied them)
 
-Tianyu Zhang, Hao Lee, and Jing Lei. (2026). "Winners with Confidence: Discrete Argmin Inference with an Application to Model Selection." *JRSSB* (accepted). \[[link](https://arxiv.org/abs/2408.02060)\]
+- Tianyu Zhang, Hao Lee, and Jing Lei. (2026). "Winners with Confidence: Discrete Argmin Inference with an Application to Model Selection." *JRSSB* (accepted). \[[link](https://arxiv.org/abs/2408.02060)\]
 
-You can always find a model that minimizes the validation error (based on a finite sample), but it does not mean this one will minimize the true population test error. Is the runner-up actually worse than the empirical winner?
-{: style="color: #24566E"}
+**You can always find a model that minimizes the validation error (based on a finite sample), but it does not mean this one will minimize the true population test error. Is the runner-up actually worse than the empirical winner?**
 
-Tianyu Zhang and Jing Lei. (2025). "Online Estimation with Rolling Validation: Adaptive Nonparametric Estimation with Streaming Data." *AoS*. \[[link](https://doi.org/10.1214/25-AOS2561)\]
+- Tianyu Zhang and Jing Lei. (2025). "Online Estimation with Rolling Validation: Adaptive Nonparametric Estimation with Streaming Data." *AoS*. \[[link](https://doi.org/10.1214/25-AOS2561)\]
 
-How do I apply cross-validation type model selection in online learning? What theoretical properties can we state?
-{: style="color: #24566E"}
+**How do I apply cross-validation type model selection in online learning? What theoretical properties can we state?**
 
-Tianyu Zhang and Noah Simon. (2023). "Regression in Tensor Product Spaces by the Method of Sieves." *EJS*. \[[link](https://doi.org/10.1214/23-EJS2188)\]
+- Tianyu Zhang and Noah Simon. (2023). "Regression in Tensor Product Spaces by the Method of Sieves." *EJS*. \[[link](https://doi.org/10.1214/23-EJS2188)\]
 
-How do we (practically) perform series estimation in moderate- to high-dimensional learning tasks? We don't want to use exponentially-many basis functions.
-{: style="color: #24566E"}
+**How do we (practically) perform series estimation in moderate- to high-dimensional learning tasks? We don't want to use exponentially-many basis functions.**
 
-Tianyu Zhang and Noah Simon. (2022). "A Sieve Stochastic Gradient Descent Estimator for Online Nonparametric Regression in Sobolev Ellipsoids." *AoS*. \[[link](https://doi.org/10.1214/22-AOS2212)\]
+- Tianyu Zhang and Noah Simon. (2022). "A Sieve Stochastic Gradient Descent Estimator for Online Nonparametric Regression in Sobolev Ellipsoids." *AoS*. \[[link](https://doi.org/10.1214/22-AOS2212)\]
 
-Can we continuously increase model complexity when more samples are revealed? Can we achieve both statistical and computational (almost) optimality in an online learning setting---where we can process each sample only once?
-{: style="color: #24566E"}
+**Can we continuously increase model complexity when more samples are revealed? Can we achieve both statistical and computational (almost) optimality in an online learning setting---where we can process each sample only once?**
 
 ## Software
 
