@@ -10,9 +10,11 @@ redirect_from:
 
 I work in statistics at the University of California, Santa Barbara. I serve on the faculty as a tenure-track assistant professor in the [Department of Statistics and Applied Probability](https://www.pstat.ucsb.edu/).
 
-From 2022 to June. 2025, I was a postdoctoral researcher at [Department of Statistics & Data Science](https://www.cmu.edu/dietrich/statistics-datascience/index.html), Carnegie Mellon University, hosted by Dr. [Kathryn Roeder](https://www.stat.cmu.edu/~roeder/) and Dr. [Jing Lei](https://www.stat.cmu.edu/~jinglei/).
+Before the current appointment, we lived in Pittsburgh and I worked as a postdoctoral researcher at [Carnegie Mellon University](https://www.cmu.edu/dietrich/statistics-datascience/index.html). I received my PhD (2017-22) from the [Department of Biostatistics](https://www.biostat.washington.edu/), University of Washington. 
 
-I received my PhD (2017-22) from [Department of Biostatistics](https://www.biostat.washington.edu/), University of Washington. My dissertation advisor was Dr. [Noah Simon](https://www.biostat.washington.edu/people/noah-simon). Before graduate school, I double-majored in biology and math at Peking University (2013-17). I also worked on business-motivated problems at Amazon and FOXO Technologies.
+I attempt to contribute to human understanding of statistics and how it is applied to real-world problems (through both research and teaching).
+
+Here is my [CV](/files/CV.pdf). Feel free to contact me if you find anything interesting.
 
 ## Research Interests
 
@@ -23,9 +25,8 @@ I'm interested in developing statistical learning methods that are computational
 -   **Online estimation with streaming data**
 -   **Single-cell RNA sequencing analysis** (both novel scientific questions and methodological developments)
 
-## Publications
+## Selected Publications
 
-A complete list of my publications is available in my [CV](/files/CV.pdf).
 
 ## Software
 
