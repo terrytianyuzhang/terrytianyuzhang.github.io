@@ -12,7 +12,7 @@ I work in statistics at the University of California, Santa Barbara. I serve on 
 
 Before the current appointment, we lived in Pittsburgh and I worked as a postdoctoral researcher at [Carnegie Mellon University](https://www.cmu.edu/dietrich/statistics-datascience/index.html). I received my PhD (2017-22) from the [Department of Biostatistics](https://www.biostat.washington.edu/), University of Washington. 
 
-I attempt to contribute to human understanding of statistics and how it is applied to real-world problems (through both research and teaching).
+I attempt to enhance human understanding of statistics and how it is applied to real-world problems (through both research and teaching).
 
 Here is my [CV](/files/CV.pdf). Feel free to contact me if you find anything interesting.
 
@@ -26,6 +26,14 @@ I'm interested in developing statistical learning methods that are computational
 -   **Single-cell RNA sequencing analysis** (both novel scientific questions and methodological developments)
 
 ## Selected Publications
+
+- Tianyu Zhang, Hao Lee, and Jing Lei. (2026). "Winners with Confidence: Discrete Argmin Inference with an Application to Model Selection." *Journal of the Royal Statistical Society: Series B*, forthcoming (accepted as a discussion paper). [Paper](https://arxiv.org/abs/2408.02060)
+
+- Tianyu Zhang and Jing Lei. (2025). "Online Estimation with Rolling Validation: Adaptive Nonparametric Estimation with Streaming Data." *The Annals of Statistics*, **53**(6), 2702–2727. [Paper](https://doi.org/10.1214/25-AOS2561)
+
+- Tianyu Zhang and Noah Simon. (2023). "Regression in Tensor Product Spaces by the Method of Sieves." *Electronic Journal of Statistics*, **17**(2), 3660–3727. [Paper](https://doi.org/10.1214/23-EJS2188)
+
+- Tianyu Zhang and Noah Simon. (2022). "A Sieve Stochastic Gradient Descent Estimator for Online Nonparametric Regression in Sobolev Ellipsoids." *The Annals of Statistics*, **50**(5), 2848–2871. [Paper](https://doi.org/10.1214/22-AOS2212)
 
 
 ## Software
