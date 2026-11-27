@@ -12,29 +12,27 @@ I work in statistics at the University of California, Santa Barbara. I serve on 
 
 Before the current appointment, we lived in Pittsburgh and I worked as a postdoctoral researcher at [Carnegie Mellon University](https://www.cmu.edu/dietrich/statistics-datascience/index.html). I received my PhD (2017-22) from the [Department of Biostatistics](https://www.biostat.washington.edu/), University of Washington. 
 
-I attempt to enhance human understanding of statistics and how it is applied to real-world problems (through both research and teaching).
+I attempt to enhance human understanding of statistics and how it is applied to real-world problems.
 
 Here is my [CV](/files/CV.pdf). Feel free to contact me if you find anything interesting.
 
-## Research Interests
+## Selected Publications (and why we studied them)
 
-I'm interested in developing statistical learning methods that are computationally scalable, grounded in solid theory, and robust in practice, including:
+Tianyu Zhang, Hao Lee, and Jing Lei. (2026). "Winners with Confidence: Discrete Argmin Inference with an Application to Model Selection." *JRSSB* (accepted). [link](https://arxiv.org/abs/2408.02060)
 
--   **Nonparametric methods** (e.g., basis expansions, reproducing kernels, and shape-constrained estimation)
--   **Model selection techniques** (especially cross-validation and its variants)
--   **Online estimation with streaming data**
--   **Single-cell RNA sequencing analysis** (both novel scientific questions and methodological developments)
+**You can always find a model that minimizes the validation error (based on a finite sample), but it does not mean this one will minimize the true population test error. Is the runner-up actually worse than the empirical winner?**
 
-## Selected Publications
+Tianyu Zhang and Jing Lei. (2025). "Online Estimation with Rolling Validation: Adaptive Nonparametric Estimation with Streaming Data." *AoS* [link](https://doi.org/10.1214/25-AOS2561)
 
-- Tianyu Zhang, Hao Lee, and Jing Lei. (2026). "Winners with Confidence: Discrete Argmin Inference with an Application to Model Selection." *Journal of the Royal Statistical Society: Series B*, forthcoming (accepted as a discussion paper). [Paper](https://arxiv.org/abs/2408.02060)
+**How do I apply cross-validation type model selection in online learning? What theoretical properties can we state?**
 
-- Tianyu Zhang and Jing Lei. (2025). "Online Estimation with Rolling Validation: Adaptive Nonparametric Estimation with Streaming Data." *The Annals of Statistics*, **53**(6), 2702–2727. [Paper](https://doi.org/10.1214/25-AOS2561)
+Tianyu Zhang and Noah Simon. (2023). "Regression in Tensor Product Spaces by the Method of Sieves." *EJS* [link](https://doi.org/10.1214/23-EJS2188)
 
-- Tianyu Zhang and Noah Simon. (2023). "Regression in Tensor Product Spaces by the Method of Sieves." *Electronic Journal of Statistics*, **17**(2), 3660–3727. [Paper](https://doi.org/10.1214/23-EJS2188)
+**How do we (practically) perform series estimation in moderate- to high-dimensional learning tasks? We don't want to use exponentially-many basis functions.**
 
-- Tianyu Zhang and Noah Simon. (2022). "A Sieve Stochastic Gradient Descent Estimator for Online Nonparametric Regression in Sobolev Ellipsoids." *The Annals of Statistics*, **50**(5), 2848–2871. [Paper](https://doi.org/10.1214/22-AOS2212)
+Tianyu Zhang and Noah Simon. (2022). "A Sieve Stochastic Gradient Descent Estimator for Online Nonparametric Regression in Sobolev Ellipsoids." *AoS* [link](https://doi.org/10.1214/22-AOS2212)
 
+**Can we continuously increase model complexity when more samples are revealed? Can we achieve both statistical and computational (almost) optimality in an online learning setting---where we can process each sample only once?**
 
 ## Software
 
@@ -50,7 +48,7 @@ Tianyu Zhang and Jing Lei. "Online Estimation with Rolling Validation: Adaptive 
 
 ### HMC. [Github](https://github.com/terrytianyuzhang/HMC). [R CRAN](https://cran.r-project.org/web/packages/HMC/index.html). [Tutorial](https://terrytianyuzhang.github.io/HMC/HMC_tutorial.html) (co-developed with Ergan Shang):
 
-Tianyu Zhang, Jing Lei, and Kathryn Roeder. "Debiased Projected Two-Sample Comparisonscfor Single-Cell Expression Data."
+Tianyu Zhang, Jing Lei, and Kathryn Roeder. "Debiased Projected Two-Sample Comparisons for Single-Cell Expression Data."
 
 ### Joint-Lassosum. [Github](https://github.com/terrytianyuzhang/JointLassosum) (with L. Klei and P. Liu as lead contributors):
 
