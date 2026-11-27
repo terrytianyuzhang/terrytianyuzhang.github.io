@@ -7,7 +7,8 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Welcome!"
+title                    : "Welcome to Tianyu's Homepage"
+browser_title            : "Tianyu Zhang, UCSB"
 title_separator          : "-"
 name                     : &name "Tianyu Zhang"
 description              : &description "personal description"
